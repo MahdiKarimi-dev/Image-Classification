@@ -76,8 +76,8 @@ The models are evaluated using:
 
 | Architecture | Test Accuracy |
 |---|---:|
-| Feedforward Neural Network | 42.55% |
-| Modified AlexNet | 87.30% |
+| Feedforward Neural Network | 43.59% |
+| Modified AlexNet | 85.90% |
 | Xception — Full Fine-Tuning | **94.95%** |
 
 The Xception model also achieved a Macro F1-Score of **94.93%**.
