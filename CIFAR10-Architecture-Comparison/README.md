@@ -113,7 +113,6 @@ CIFAR10-Architecture-Comparison/
 │   ├── 05_Transfer_Learning.ipynb
 │   └── 06_Model_Comparison.ipynb
 ├── results/
-├── models/
 ├── requirements.txt
 └── README.md
 ```
@@ -138,7 +137,6 @@ CIFAR10-Architecture-Comparison/
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
-- Google Colab
 
 ## Conclusion
 
